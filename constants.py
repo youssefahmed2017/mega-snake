@@ -501,7 +501,7 @@ SECRET_SHOP_ITEMS = [
     ("A Second Snake", "Priceless", "It's just staring at you."),
 ]
 
-GAME_VERSION = "3.4.0"
+GAME_VERSION = "3.5.0"
 
 # Discord Rich Presence (discord_presence.py). The Application ID from discord.com/developers ->
 # Applications -> MEGA SNAKE -> General Information; the app's name is what Discord shows after
@@ -527,6 +527,15 @@ ONLINE_SERVER_URL = "wss://megasnake-online.megasnake-online.workers.dev"
 GHOST_MAX_TICKS = 5000
 
 CHANGELOG = [
+    ("3.5.0", [
+        "Discord shows what you're playing: the mode, your score and how long the run",
+        "  has lasted (turn it off in Settings > Gameplay > Discord Status)",
+        "Linux: the game adds itself to your app menu, so it starts from there without",
+        "  the \"are you sure you want to run this program?\" prompt",
+        "Windows: the game now shows its name, publisher and version in Task Manager",
+        "  and in the file's Properties",
+        "Plays multiplayer with 3.4.0",
+    ]),
     ("3.4.0", [
         "Multiplayer (LAN and online) now has every mode, including the Arcade games:",
         "  Classic, Walls, Maze, Battle, Timed, Hardcore, Daily, Roguelite, Food Rush,",
