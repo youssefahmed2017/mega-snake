@@ -47,9 +47,9 @@ jobs:
         shell: bash
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -96,7 +96,7 @@ jobs:
         if: matrix.os == 'macos-latest'
         run: ditto -c -k --sequesterRsrc package MegaSnake-itch-${{ matrix.channel }}.zip
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: itch-${{ matrix.channel }}
           path: MegaSnake-itch-${{ matrix.channel }}.zip
@@ -110,9 +110,9 @@ jobs:
       ITCH_TARGET: ${{ vars.ITCH_TARGET }}
       BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
     steps:
-      - uses: actions/checkout@v4  # only to read GAME_VERSION below
+      - uses: actions/checkout@v7  # only to read GAME_VERSION below
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: itch
 
